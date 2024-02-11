@@ -90,7 +90,7 @@
 
 ![image](https://github.com/PoluektovaDarya/foodCat/assets/123874713/21d77148-8c7f-4517-a045-2566136703b3)
 
-##3. SQLite 
+## 3. SQLite 
 Представляет библиотеку, которая написана на языке C и которая реализует движок реляционных баз данных. SQLite, возможно, самая используемая система баз данных (Android, iOS, Mac, Windows 10/11).
 
 ![image](https://github.com/PoluektovaDarya/foodCat/assets/123874713/05d2625a-402a-4583-876b-820ed080d797)

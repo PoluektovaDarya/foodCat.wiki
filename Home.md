@@ -141,27 +141,27 @@
 
 ![image](https://github.com/PoluektovaDarya/foodCat/assets/123874713/3b4ff090-57b7-453d-ae5d-343d510630d6)
 
-# 5. Диаграммы
-## 5.1 Диаграмма вариантов использования
+# 9. Диаграммы
+## 9.1 Диаграмма вариантов использования
  Актеры системы:
  - Пользователь.
 
 ![image](https://github.com/PoluektovaDarya/foodCat/assets/123874713/e1cb7a3a-c02c-4314-b61e-1de59ec20518)
 
-## 5.2 Диаграмма классов
+## 9.2 Диаграмма классов
  Классы системы:
 - Пользователь;
 - Система.
 
 ![image](https://github.com/PoluektovaDarya/foodCat/assets/123874713/c31a9a52-cd0b-463c-9e2d-efc4d3d7bdec)
 
-## 5.3 Диаграмма компонентов 
+## 9.3 Диаграмма компонентов 
  Компоненты системы:
 - Пользователь;
 - Система.
 
 ![image](https://github.com/PoluektovaDarya/foodCat/assets/123874713/c51e23e6-91d5-4daa-bacd-543a7a1a13b1)
 
-# Макет приложения 
+# 10. Макет приложения 
 
 ![image](https://github.com/PoluektovaDarya/foodCat/assets/123874713/3d52ded7-f706-455f-9a76-0a349a669925)
